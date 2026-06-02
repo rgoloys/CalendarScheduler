@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply min-h-screen bg-canvas text-ink antialiased transition-colors dark:bg-slate-950 dark:text-slate-100;
+  }
+
+  input,
+  select,
+  textarea {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-slate-800 outline-none transition focus:border-sky-400 focus:ring-2 focus:ring-sky-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:focus:ring-sky-900;
+  }
+
+  button {
+    @apply transition;
+  }
+}
+
+.fc {
+  --fc-border-color: rgb(203 213 225 / 0.7);
+  --fc-button-bg-color: #0f172a;
+  --fc-button-border-color: #0f172a;
+  --fc-button-hover-bg-color: #0369a1;
+  --fc-button-hover-border-color: #0369a1;
+  --fc-today-bg-color: rgb(184 230 254 / 0.35);
+}
+
+.dark .fc {
+  --fc-border-color: rgb(71 85 105 / 0.7);
+  --fc-page-bg-color: #0f172a;
+  --fc-neutral-bg-color: #1e293b;
+  --fc-list-event-hover-bg-color: #1e293b;
+}
+

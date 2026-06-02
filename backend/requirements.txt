@@ -1,0 +1,13 @@
+Django==6.0.5
+djangorestframework==3.17.1
+django-cors-headers==4.9.0
+celery==5.6.3
+redis==8.0.0
+psycopg[binary]==3.3.4
+gunicorn==26.0.0
+python-dotenv==1.2.2
+python-dateutil==2.9.0.post0
+celery>=5.3
+python -m pip install python-dotenv
+python -m pip install django-cors-headers
+No module named 'rest_framework'
